@@ -1,0 +1,6 @@
+{
+  "name": "饮料数智工厂系统",
+  "description": "面向快消品饮料行业的B端数智工厂管理系统，支持生产线数字孪生、配料混合重构、灌装包装监测、AI智能配料调味优化、质检管控及工单运维系统。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
